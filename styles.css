@@ -45,7 +45,7 @@ body {
 .btn-primary { background: #2f66a8; color: #ffffff; border-color: #2f66a8; }
 .btn-primary:hover { background: #3b78c7; color: #ffffff; }
 
-.blog-list { padding: 10px 0 20px; display: grid; grid-template-columns: 1fr; gap: 10px; }
+.blog-list { padding: 10px 0 20px; }
 
 .blog-entry {
   border: 1px solid #444444;
